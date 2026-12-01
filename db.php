@@ -3,7 +3,7 @@ $host = 'localhost';
 $port = '5432';
 $dbname = 'distribusiairminum';
 $user = 'postgres';
-$password = '*SalsabilaIPB62*';
+$password = ' ';
 
 $conn = pg_connect("host=$host port=$port dbname=$dbname user=$user password=$password");
 
