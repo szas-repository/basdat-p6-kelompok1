@@ -61,7 +61,7 @@ Pengelolaan operasional distribusi air minum secara menyeluruh, mulai dari penca
 
 ### 5. Buka Aplikasi di Browser
 1. Buka browser dan akses alamat:
-   `http://localhost/distribusi-air-minum/`
+   `http://localhost/DistribusiAirMinum/`
 2. Aplikasi siap digunakan untuk memantau dashboard serta mengelola data pelanggan, pesanan, pembayaran, pengiriman, stok, galon, dan gift.
 
 ## Catatan
